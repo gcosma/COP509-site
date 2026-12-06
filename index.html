@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COP509 Natural Language Processing</title>
+  <meta name="description" content="Week-by-week guide to COP509 Natural Language Processing: lecture slides and labs.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">MSc Artificial Intelligence, Loughborough University</p>
+      <h1>COP509 Natural Language Processing</h1>
+      <p class="lede">The module runs over ten weeks and twenty sessions. Each week has two 40-minute lecture sessions and a one-hour lab; Week 1 starts with a short Session 0 about the module. Each week below lists its sessions and its lab. The slides are written so that you can follow a session you missed from the PDF alone.</p>
+      <div class="hero-actions">
+        <a class="btn light" href="#week-1">Go to week 1</a>
+        <a class="btn" href="slides/COP509-all-slides.zip">All released slides (zip)</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="weeknav" aria-label="Weeks">
+    <div class="wrap">
+      <a href="#week-1">Week 1</a>
+      <a href="#week-2">Week 2</a>
+      <a href="#week-3">Week 3</a>
+      <a href="#week-4">Week 4</a>
+      <a href="#week-5">Week 5</a>
+      <a href="#week-6">Week 6</a>
+      <a href="#week-7">Week 7</a>
+      <a href="#week-8">Week 8</a>
+      <a href="#week-9">Week 9</a>
+      <a href="#week-10">Week 10</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="howto">
+      <div>
+        <h2>How each week works</h2>
+        <p><b>Lectures</b> are 40 minutes each, two each week. Read the slides before or after; each deck has learning outcomes at the start and key takeaways at the end.</p>
+        <p><b>Labs</b> last one hour: a worked tutorial you run cell by cell, then an activity where you apply it yourself.</p>
+      </div>
+      <div>
+        <h2>Opening a lab in Google Colab</h2>
+        <p>Click <b>Open in Colab</b> on the lab card, then <b>File &rarr; Save a copy in Drive</b> so your work is kept.</p>
+        <p>The labs run on Colab's free tier. If a lab needs a GPU, choose <b>Runtime &rarr; Change runtime type &rarr; T4 GPU</b>.</p>
+      </div>
+    </section>
+    
+      <section class="week" id="week-1">
+        <header>
+          <div>
+            <span class="wk">Week 1</span>
+            <span class="date">Sessions 0&ndash;2</span>
+          </div>
+          <h3>What NLP is, and finding documents that match</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 0</span>
+            <h4>About the module</h4>
+            <p>A short introduction: the module aims and objectives, what will be taught, and what is expected of you.</p>
+          </div>
+          <a class="btn" href="slides/00.AboutTheModule.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 1</span>
+            <h4>What is natural language processing?</h4>
+            <p>Why language is hard for computers, how text becomes numbers (tokens and embeddings), and how today&#x27;s reasoning models learn to reason.</p>
+          </div>
+          <a class="btn" href="slides/01.WhatIsNLP.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 2</span>
+            <h4>Boolean retrieval</h4>
+            <p>Information retrieval, the term-document matrix, the inverted index and answering AND, OR and NOT queries.</p>
+          </div>
+          <a class="btn" href="slides/02.BooleanRetrieval.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>Boolean search with an inverted index</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><a class="btn primary" href="https://colab.research.google.com/github/gcosma/COP509-site/blob/main/labs/Lab01_BooleanSearch.ipynb" target="_blank" rel="noopener">Open in Colab</a><a class="btn" href="labs/Lab01_BooleanSearch.ipynb" download>Download notebook</a></div>
+        </div>
+      </section>
+      <section class="week" id="week-2">
+        <header>
+          <div>
+            <span class="wk">Week 2</span>
+            <span class="date">Sessions 3&ndash;4</span>
+          </div>
+          <h3>Preparing text and ranking results</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 3</span>
+            <h4>Text processing: cleaning, subword tokenisation and PDFs</h4>
+            <p>Why cleaning depends on the task, normalisation, stop words, stemming and lemmatisation, BPE and WordPiece, and getting text out of PDFs.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 4</span>
+            <h4>Ranked retrieval: Jaccard, TF-IDF and BM25</h4>
+            <p>Why search engines rank documents, and three ways to score them, from word overlap to the BM25 formula used in real search engines.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>Cleaning, tokenising and ranking (TF-IDF, BM25)</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+      </section>
+      <section class="week" id="week-3">
+        <header>
+          <div>
+            <span class="wk">Week 3</span>
+            <span class="date">Sessions 5&ndash;6</span>
+          </div>
+          <h3>Vectors, and measuring how good a search is</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 5</span>
+            <h4>Cosine similarity and the vector space model</h4>
+            <p>Documents and queries as TF-IDF vectors, why cosine beats raw distance, and a full worked ranking example.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 6</span>
+            <h4>Evaluating retrieval</h4>
+            <p>Test collections, precision and recall, then the ranked measures used in practice: MAP, MRR and nDCG.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>Cosine retrieval and evaluation (MAP, MRR, nDCG)</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+      </section>
+      <section class="week" id="week-4">
+        <header>
+          <div>
+            <span class="wk">Week 4</span>
+            <span class="date">Sessions 7&ndash;8</span>
+          </div>
+          <h3>Near-duplicates and latent meaning</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 7</span>
+            <h4>Other similarity measures, and near-duplicates at scale</h4>
+            <p>Similarity versus distance, shingles, MinHash and LSH, and why deduplicating training data matters for LLMs.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 8</span>
+            <h4>Latent semantic indexing</h4>
+            <p>The vocabulary mismatch problem, the SVD, working in a reduced concept space, and projecting a query into it.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>Near-duplicates and LSI</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+      </section>
+      <section class="week" id="week-5">
+        <header>
+          <div>
+            <span class="wk">Week 5</span>
+            <span class="date">Sessions 9&ndash;10</span>
+          </div>
+          <h3>Dense retrieval and attention</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 9</span>
+            <h4>Word embeddings and dense retrieval</h4>
+            <p>Word2Vec, GloVe and fastText, bi-encoders trained contrastively, approximate nearest-neighbour search and hybrid search.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 10</span>
+            <h4>Attention and the Transformer</h4>
+            <p>Self-attention step by step, multi-head attention, positions, and encoder, decoder and encoder-decoder models.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>Dense retrieval and attention by hand</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+      </section>
+      <section class="week" id="week-6">
+        <header>
+          <div>
+            <span class="wk">Week 6</span>
+            <span class="date">Sessions 11&ndash;12</span>
+          </div>
+          <h3>BERT and modern search pipelines</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 11</span>
+            <h4>BERT, fine-tuning and sentence transformers</h4>
+            <p>How BERT is pre-trained, how it is fine-tuned for a task, and how sentence transformers turn it into a search model.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 12</span>
+            <h4>Re-ranking and modern retrieval pipelines</h4>
+            <p>Retrieve then re-rank, cross-encoders, ColBERT, SPLADE and using an LLM as a re-ranker.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>BERT, sentence embeddings and re-ranking</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+      </section>
+      <section class="week" id="week-7">
+        <header>
+          <div>
+            <span class="wk">Week 7</span>
+            <span class="date">Sessions 13&ndash;14</span>
+          </div>
+          <h3>How LLMs are made, and using them well</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 13</span>
+            <h4>How large language models are trained and adapted</h4>
+            <p>Pre-training as next-token prediction, instruction tuning, RLHF and DPO, LoRA, and when to prompt, retrieve or fine-tune.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 14</span>
+            <h4>Using large language models well</h4>
+            <p>Prompting, temperature, structured JSON output, how far to trust confidence, and LLM-as-a-judge.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>What an LLM learns, and how to prompt it</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+        <div class="lab extra">
+          <div class="body">
+            <span class="tag">Extra lab · Dr Mikel W.</span>
+            <h4>Build your own chatbot (optional)</h4>
+            <p>Write a small FastAPI backend that streams answers from free LLMs through OpenRouter, with a ready-made web page. Runs on your own computer with your own free OpenRouter key; start with HowToRun.pdf.</p>
+          </div>
+          <div class="actions"><span class="btn off">Not yet released</span></div>
+        </div>
+        <div class="lab extra">
+          <div class="body">
+            <span class="tag">Extra lab · Petros Andreou</span>
+            <h4>Loading large models with less memory (optional)</h4>
+            <p>Four ways to load a large PyTorch model in less GPU memory, measured on a free Colab T4 GPU.</p>
+          </div>
+          <div class="actions"><span class="btn off">Not yet released</span></div>
+        </div>
+      </section>
+      <section class="week" id="week-8">
+        <header>
+          <div>
+            <span class="wk">Week 8</span>
+            <span class="date">Sessions 15&ndash;16</span>
+          </div>
+          <h3>Retrieval-augmented generation</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 15</span>
+            <h4>Retrieval-augmented generation I: building the pipeline</h4>
+            <p>Why an LLM needs retrieval, the two phases of RAG, loading documents, chunking with overlap and embedding chunks.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 16</span>
+            <h4>Retrieval-augmented generation II: retrieval, generation and evaluation</h4>
+            <p>Vector databases, choosing k, grounded prompts, evaluating retrieval and answers separately, and common failure modes.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>Build and evaluate a RAG system</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+      </section>
+      <section class="week" id="week-9">
+        <header>
+          <div>
+            <span class="wk">Week 9</span>
+            <span class="date">Sessions 17&ndash;18</span>
+          </div>
+          <h3>Responsible use, and summarising text</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 17</span>
+            <h4>Hallucination, bias and responsible use</h4>
+            <p>Why models hallucinate and how to reduce it, bias in embeddings and LLMs, privacy, documentation and research practice.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 18</span>
+            <h4>Text summarisation: methods and architectures</h4>
+            <p>Extractive (with a TextRank worked example) and abstractive summarisation, BART, T5 and PEGASUS, LLMs and long documents.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>Hallucination, bias, and summarising text</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+      </section>
+      <section class="week" id="week-10">
+        <header>
+          <div>
+            <span class="wk">Week 10</span>
+            <span class="date">Sessions 19&ndash;20</span>
+          </div>
+          <h3>Evaluating summaries, and revision</h3>
+          
+        </header>
+        <h5>Lectures</h5>
+        <ol class="sessions">
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 19</span>
+            <h4>Evaluating summaries</h4>
+            <p>ROUGE by hand, BERTScore, checking faithfulness with NLI and QA, and LLM judges and their biases.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        <li class="session">
+          <div class="body">
+            <span class="sess">Session 20</span>
+            <h4>Revision: the module in one session</h4>
+            <p>The key idea of every session, the threads that join them, and eight practice questions with answers.</p>
+          </div>
+          <span class="btn off">Slides not yet released</span>
+        </li>
+        </ol>
+        
+        <div class="lab">
+          <div class="body">
+            <span class="tag">Lab · 1 hour</span>
+            <h4>Evaluating summaries, and the module in one pipeline</h4>
+            <p>A worked tutorial, then an activity that builds on it.</p>
+          </div>
+          <div class="actions"><span class="btn off">Notebook not yet released</span></div>
+        </div>
+      </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© 2027 Loughborough University, Prof. G. Cosma</p>
+  </footer>
+
+  <script>
+    // Browsers may reuse a saved copy of this page for up to 10 minutes, or
+    // restore it from memory after Back. Fetch the latest version and swap in
+    // the week list if anything was released or hidden since.
+    (function () {
+      function refresh() {
+        if (!window.fetch || !window.DOMParser) return;
+        fetch(location.pathname + '?v=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.text() : null; })
+          .then(function (html) {
+            if (!html) return;
+            var fresh = new DOMParser().parseFromString(html, 'text/html');
+            ['main', '.weeknav', '.hero-actions'].forEach(function (sel) {
+              var now = document.querySelector(sel), next = fresh.querySelector(sel);
+              if (now && next && now.innerHTML !== next.innerHTML) now.innerHTML = next.innerHTML;
+            });
+          })
+          .catch(function () {});
+      }
+      refresh();
+      window.addEventListener('pageshow', function (e) { if (e.persisted) refresh(); });
+    })();
+  </script>
+</body>
+</html>
